@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Required for LLDB to attach. Without it Xcode fails with
+         "Could not attach to pid" / "not permitted to debug". -->
+    <key>com.apple.security.get-task-allow</key>
+    <true/>
+
+    <!-- The App Sandbox is deliberately OFF. A sandboxed app cannot see mount
+         points created by other processes under /Volumes, and cannot invoke
+         diskutil or osascript to mount them. -->
+    <key>com.apple.security.app-sandbox</key>
+    <false/>
+</dict>
+</plist>

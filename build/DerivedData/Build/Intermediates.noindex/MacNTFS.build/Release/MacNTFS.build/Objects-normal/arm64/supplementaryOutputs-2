@@ -1,0 +1,12 @@
+{
+  "/Users/tonyjones/Documents/Dev/MacNTFS/Sources/MacNTFS/ContentView.swift" : {
+    "abi-baseline-json" : "/Users/tonyjones/Documents/Dev/MacNTFS/build/DerivedData/Build/Intermediates.noindex/MacNTFS.build/Release/MacNTFS.build/Objects-normal/arm64/MacNTFS.abi.json",
+    "const-values" : "/Users/tonyjones/Documents/Dev/MacNTFS/build/DerivedData/Build/Intermediates.noindex/MacNTFS.build/Release/MacNTFS.build/Objects-normal/arm64/MacNTFS-primary.swiftconstvalues",
+    "dependencies" : "/Users/tonyjones/Documents/Dev/MacNTFS/build/DerivedData/Build/Intermediates.noindex/MacNTFS.build/Release/MacNTFS.build/Objects-normal/arm64/MacNTFS-primary.d",
+    "diagnostics" : "/Users/tonyjones/Documents/Dev/MacNTFS/build/DerivedData/Build/Intermediates.noindex/MacNTFS.build/Release/MacNTFS.build/Objects-normal/arm64/MacNTFS-primary.dia",
+    "objc-header" : "/Users/tonyjones/Documents/Dev/MacNTFS/build/DerivedData/Build/Intermediates.noindex/MacNTFS.build/Release/MacNTFS.build/Objects-normal/arm64/MacNTFS-Swift.h",
+    "swiftdoc" : "/Users/tonyjones/Documents/Dev/MacNTFS/build/DerivedData/Build/Intermediates.noindex/MacNTFS.build/Release/MacNTFS.build/Objects-normal/arm64/MacNTFS.swiftdoc",
+    "swiftmodule" : "/Users/tonyjones/Documents/Dev/MacNTFS/build/DerivedData/Build/Intermediates.noindex/MacNTFS.build/Release/MacNTFS.build/Objects-normal/arm64/MacNTFS.swiftmodule",
+    "swiftsourceinfo" : "/Users/tonyjones/Documents/Dev/MacNTFS/build/DerivedData/Build/Intermediates.noindex/MacNTFS.build/Release/MacNTFS.build/Objects-normal/arm64/MacNTFS.swiftsourceinfo"
+  }
+}

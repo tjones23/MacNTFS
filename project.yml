@@ -1,0 +1,55 @@
+# XcodeGen spec. Regenerate the project with:  xcodegen generate
+#
+# Package.swift alone is not enough for Xcode: an SPM executableTarget produces a
+# bare binary rather than an .app bundle, so there is no Info.plist and no
+# get-task-allow entitlement — which is what the debugger needs in order to attach.
+name: MacNTFS
+options:
+  bundleIdPrefix: com.macntfs
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    # No Developer ID exists on this machine, so ad-hoc signing is the only option.
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    # Hardened runtime plus ad-hoc signing blocks the debugger; it is only needed
+    # for notarised distribution, which does not apply here.
+    ENABLE_HARDENED_RUNTIME: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  MacNTFS:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/MacNTFS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.macntfs.app
+        PRODUCT_NAME: MacNTFS
+        INFOPLIST_FILE: Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Resources/MacNTFS.entitlements
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        COMBINE_HIDPI_IMAGES: YES
+    dependencies:
+      - sdk: DiskArbitration.framework
+      - sdk: IOKit.framework
+
+schemes:
+  MacNTFS:
+    build:
+      targets:
+        MacNTFS: all
+    run:
+      config: Debug
+      # Without this the app inherits Xcode's environment and the Finder can end up
+      # opening windows behind the IDE.
+      askForAppToLaunch: false
+    profile:
+      config: Release
