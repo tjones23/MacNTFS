@@ -1,15 +1,15 @@
 # MacNTFS
 
-A small macOS app that finds external NTFS drives and mounts them **read-write**, then
-opens them in the Finder.
+A small macOS app that finds external NTFS drives and lets the user mount them with **read-write** access, then
+opens them in Finder.
 
 ## Why this is needed
 
-macOS 26 mounts NTFS automatically, but **read-only**. Plugging in an NTFS drive
+macOS mounts NTFS automatically, but **read-only**. Plugging in an NTFS drive
 gives you a mount like:
 
 ```
-/dev/disk13s1 on /Volumes/Media (ntfs, local, nodev, nosuid, read-only, noowners, noatime, fskit)
+/dev/disk13s1 on /Volumes/ExternalDrive (ntfs, local, nodev, nosuid, read-only, noowners, noatime, fskit)
 ```
 
 Note `fskit`: the driver is now an FSKit module rather than a kext, which is why
@@ -124,15 +124,3 @@ This uses `uid=`/`gid=`, so the volume gets real ownership and `ls -l` shows the
 right user. `nosuid` and `nodev` ensure a foreign NTFS volume cannot carry setuid
 binaries or device nodes. `noappledouble` keeps `._` files off the drive so it stays
 clean for Windows.
-
-## Status
-
-Verified end-to-end on macOS 26.5.2 (arm64) with a 500 GB USB NTFS drive:
-
-```
-/dev/disk4s1 on /Volumes/Media (macfuse, local, nodev, nosuid, synchronous, noatime)
-drwxrwxrwx  1 tonyjones  staff  /Volumes/Media      ← write test passed
-```
-
-Detection, driver location, read-only → read-write remount, ownership mapping, and
-Finder reveal all work.
