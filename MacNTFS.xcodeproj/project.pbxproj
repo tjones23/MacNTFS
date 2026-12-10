@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		0037133F4D6F4A1C17FD828B /* PrivilegedShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80275DD1D69AF6EAB801A415 /* PrivilegedShell.swift */; };
+		275BB31BF410137150DD833E /* SleepGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9C5E6DBF280D7977396976 /* SleepGuard.swift */; };
 		2D871ADF7CE468463A232281 /* DiskScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2E6F79C00E97BDFFF4E3ADB /* DiskScanner.swift */; };
 		31262720FDCA1CD003A09460 /* MacNTFSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F2356F1549D11F9BD826CA2 /* MacNTFSApp.swift */; };
 		407A9D2022C6A7B1EE1ACB41 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5030D0D0F30EA2ED4157A185 /* Models.swift */; };
@@ -21,6 +22,7 @@
 
 /* Begin PBXFileReference section */
 		07D1D0231825219D57386D47 /* MacNTFS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacNTFS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D9C5E6DBF280D7977396976 /* SleepGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepGuard.swift; sourceTree = "<group>"; };
 		3EDAFA6EA49D87771E6F03C3 /* MountManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MountManager.swift; sourceTree = "<group>"; };
 		5030D0D0F30EA2ED4157A185 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		57FED06B65093E62D80AD587 /* DiskArbitration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DiskArbitration.framework; path = System/Library/Frameworks/DiskArbitration.framework; sourceTree = SDKROOT; };
@@ -73,6 +75,7 @@
 				5030D0D0F30EA2ED4157A185 /* Models.swift */,
 				3EDAFA6EA49D87771E6F03C3 /* MountManager.swift */,
 				80275DD1D69AF6EAB801A415 /* PrivilegedShell.swift */,
+				3D9C5E6DBF280D7977396976 /* SleepGuard.swift */,
 				F738CD3207F15D5C108C7989 /* SystemAccess.swift */,
 			);
 			path = MacNTFS;
@@ -162,6 +165,7 @@
 				407A9D2022C6A7B1EE1ACB41 /* Models.swift in Sources */,
 				9D0DDC6CB86F7F5F44D0FE86 /* MountManager.swift in Sources */,
 				0037133F4D6F4A1C17FD828B /* PrivilegedShell.swift in Sources */,
+				275BB31BF410137150DD833E /* SleepGuard.swift in Sources */,
 				834ACE672739D1D67C9A06F2 /* SystemAccess.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -1,2 +1,0 @@
-Target dependency graph (1 target)
-Target 'MacNTFS' in project 'MacNTFS' (no dependencies)
