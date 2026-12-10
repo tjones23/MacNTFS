@@ -4,6 +4,7 @@ import SwiftUI
 struct MacNTFSApp: App {
     @StateObject private var scanner = DiskScanner()
     @StateObject private var mounter = MountManager()
+    @State private var sleepGuard = SleepGuard()
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
 
     var body: some Scene {
@@ -11,6 +12,12 @@ struct MacNTFSApp: App {
             ContentView()
                 .environmentObject(scanner)
                 .environmentObject(mounter)
+                .onAppear {
+                    // Detach FUSE volumes before sleep; see SleepGuard for why.
+                    sleepGuard.volumesProvider = { scanner.volumes }
+                    sleepGuard.onChange = { scanner.rescan() }
+                    sleepGuard.start()
+                }
         }
         .windowResizability(.contentMinSize)
         .commands {
